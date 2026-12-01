@@ -179,6 +179,8 @@
 .journal .field-meals {padding-block-start:clamp(.72rem,2.15vw,1.65rem)}
 .journal .prep-grid .panel {background:#f6f7eced;border-color:#77988768}
 .journal .prep-grid .prep-decision {background:linear-gradient(135deg,#2c564a,#28534a);color:#eef2e8}
+.journal #budget-panel .budget-mode button {white-space:nowrap}
+.journal #budget-panel .budget-summary > div {border-radius:.58rem}
 .journal .stay-pair .stay-photo img {width:100%;aspect-ratio:1.48;object-fit:cover}
 .journal .prep-grid .packing-row .iconbtn {border-radius:50%;width:29px;height:29px;min-height:29px;padding:0}
 .journal .prep-grid .packing-row .iconbtn .icon {height:14px;width:14px}
@@ -197,6 +199,21 @@ body.journal #return.return-section {background:linear-gradient(180deg,#dce9e296
 .journal .ending-inner {padding-block:clamp(3.7rem,10vw,8rem)}
 .journal .ending-note {color:#edf3e7;font-size:clamp(.88rem,1.5vw,1.16rem);max-inline-size:28em;line-height:1.68;margin:.46rem 0 1.15rem}
 
+@media (min-width:900px) {
+  .journal #budget-panel .budget-overview {
+    grid-template-columns:minmax(0,1fr);
+    gap:.62rem;
+  }
+  .journal #budget-panel .budget-head {align-items:center}
+  .journal #budget-panel .budget-summary {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .journal #budget-panel .budget-notes {
+    display:flex;
+    flex-wrap:wrap;
+    align-items:baseline;
+    gap:.18rem .72rem;
+  }
+  .journal #budget-panel .budget-alert {margin:0}
+}
 @media (min-width:1000px) {
   .journal .prep-grid {
     display:grid;
